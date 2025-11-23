@@ -1,0 +1,423 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #0d0d0d;
+    color: #ffffff;
+    scroll-behavior: smooth;
+}
+
+/* Navigation */
+header {
+    width: 100%;
+    padding: 20px 50px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(10px);
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #00ffff;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00ffff;
+}
+
+/* Sections */
+.section {
+    padding: 120px 50px;
+    min-height: 100vh;
+}
+
+/* Home Section */
+/* Home Section Background */
+.home {
+  height: 100vh;
+  width: 100%;
+  background: url("/assest/workspace-1280538_1920.jpg") no-repeat center center/cover;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+/* Dark Overlay */
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.55);
+}
+
+/* Text Content */
+.home-content {
+  position: relative;
+  z-index: 2;
+  color: #fff;
+  padding: 20px;
+}
+
+.home-content h1 {
+  font-size: 60px;
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+
+.home-content p {
+  font-size: 22px;
+  opacity: 0.9;
+  margin-bottom: 25px;
+}
+
+/* Button Styling */
+.btn {
+  padding: 12px 30px;
+  background: #fff;
+  color: #000;
+  border-radius: 30px;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+  transition: 0.3s ease-in-out;
+}
+
+.btn:hover {
+  background: #d81111;
+  transform: translateY(-3px);
+}
+/* --------------------------------------------------------------------------------------------------------------------------------------- */
+/* About Section Background */
+/* === ABOUT SECTION WITH SLIDE ANIMATION === */
+.about-section {
+    background: #0c49c3;
+    padding: 100px 0;
+    background: url("/assest/pen-4337521_1920.jpg") no-repeat center center/cover;
+}
+
+.about-container {
+    width: 85%;
+    margin: auto;
+}
+
+.about-title {
+    font-size: 42px;
+    text-align: center;
+    margin-bottom: 40px;
+    color: #00e5ff;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+/* Card + Animation */
+.about-card {
+    background: #1b1f24;
+    padding: 35px;
+    max-width: 900px;
+    margin: auto;
+    border-radius: 18px;
+    border: 1px solid rgba(255,255,255,0.1);
+    box-shadow: 0 0 25px rgba(0,0,0,0.35);
+
+    /* animation */
+    opacity: 0;
+    transform: translateX(-80px);
+    animation: slideInAbout 0.9s ease-out forwards;
+}
+
+/* Titles inside card */
+.about-card h3 {
+    margin-top: 25px;
+    color: #4db8ff;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+/* Paragraph text */
+.about-card p {
+    color: #d4d4d4;
+    font-size: 16px;
+    margin-top: 8px;
+    line-height: 1.7;
+}
+
+/* Slide animation */
+@keyframes slideInAbout {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+
+/* --------------------------------------------------------------------------------------------------------------------------------- */
+/* Skills Section */
+.skills-section {
+  padding: 80px 20px;
+   background: url("/assest/coffee-2242213_1920.jpg") no-repeat center center/cover;
+  text-align: center;
+}
+
+.skills-section h2 {
+  font-size: 40px;
+  margin-bottom: 40px;
+  font-weight: 700;
+  color: #222;
+}
+
+/* Grid Layout */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+/* Cards */
+.skill-card {
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+  border: 1px solid #eaeaea;
+}
+
+/* Card Hover */
+.skill-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.15);
+}
+
+/* Titles */
+.skill-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* Text */
+.skill-card p {
+  font-size: 16px;
+  color: #666;
+  line-height: 1.5;
+}
+
+
+/* ------------------------------------------------------------------------------------------------------------------------------------------ */
+
+/* Projects Section */
+/* Project Section */
+.projects-section {
+    padding: 80px 0;
+    background: linear-gradient(135deg, #0f0f0f, #1b1b1b);
+     background: url("/assest/city-7459162_1920.jpg") no-repeat center center/cover;
+    color: #fff;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 42px;
+    margin-bottom: 50px;
+    letter-spacing: 1px;
+}
+
+/* Grid Layout */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    width: 90%;
+    margin: auto;
+}
+
+/* Project Card */
+.project-card {
+    background: #1e1e1e;
+    padding: 25px;
+    border-radius: 15px;
+    transition: 0.3s ease;
+    box-shadow: 0 0 0px rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255,255,255,0.1);
+}
+
+.project-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 20px rgba(0,0,0,0.4);
+    border-color: #ffca63;
+}
+
+/* Tech Stack */
+.project-card .stack {
+    color: #ffca63;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+/* List Styling */
+.project-card ul {
+    text-align: left;
+    margin-top: 15px;
+    padding-left: 15px;
+}
+
+.project-card ul li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+    list-style-type: "✔ ";
+    color: #ddd;
+}
+
+/* --------------------------------------------------------------------------------------------------------------------------- */
+/* Contact Section */
+.contact-section {
+    padding: 80px 0;
+    text-align: center;
+    background: url('https://images.unsplash.com/photo-1520607162513-77705c0f0d4a')
+        no-repeat center/cover;
+    color: #fff;
+    position: relative;
+}
+
+.contact-section::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.65); /* dark overlay */
+}
+
+.contact-section * {
+    position: relative; /* brings text above overlay */
+}
+
+.contact-section h2 {
+    font-size: 40px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+/* Contact Card */
+.contact-card {
+    max-width: 450px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.12);
+    padding: 30px;
+    border-radius: 15px;
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Each Item */
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 20px 0;
+    font-size: 20px;
+}
+
+.contact-item .icon {
+    font-size: 28px;
+}
+
+/* Contact links */
+.contact-item a {
+    color: #ffd369;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.contact-item a:hover {
+    text-decoration: underline;
+}
+/* -------------------------------------------------------------------------------------------------------------------------------------- */
+/* Section Titles */
+.section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #00ffff;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 15px;
+    }
+
+    #home h2 {
+        font-size: 32px;
+    }
+}
+/* Footer */
+footer {
+    width: 100%;
+    padding: 25px 50px;
+    text-align: center;
+    background: #0a0a0a;
+    color: #777;
+    border-top: 1px solid #111;
+    margin-top: 40px;
+}
+
+.footer-socials {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.footer-socials a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.footer-socials a:hover {
+    color: #00bfbf;
+}
